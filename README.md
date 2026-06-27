@@ -4,8 +4,10 @@ A full-stack task management application built with the MERN stack (MongoDB, Exp
 
 ## Live Demo
 
-- Frontend: _add your deployed Vercel URL here after deployment_
-- Backend API: _add your deployed Render URL here after deployment_
+- Frontend: [task-tracker-vert-six.vercel.app](https://task-tracker-vert-six.vercel.app)
+- Backend API: [task-tracker-86uw.onrender.com](https://task-tracker-86uw.onrender.com)
+
+> Note: the backend runs on Render's free tier, which spins down after periods of inactivity. The first request after some idle time can take 30–50 seconds to respond while the server wakes up — this is expected, not a bug.
 
 ## Features
 
